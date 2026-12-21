@@ -1,0 +1,7 @@
+algorithm,min_sup,seconds,patterns,multistep
+apriori_all,0.05,0.988595,1517,1469
+prefix,0.05,1.06513,1517,1469
+apriori_all,0.1,0.152259,122,103
+prefix,0.1,0.176325,122,103
+apriori_all,0.2,0.0399,15,5
+prefix,0.2,0.045095,15,5
